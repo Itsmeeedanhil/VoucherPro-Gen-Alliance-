@@ -316,7 +316,7 @@ export const KayakCheckVoucherLayout: React.FC<Props> = ({
       textAlign: align,
       lineHeight: 1.2,
       color: "#000000",
-      fontFamily: "Arial, Helvetica, sans-serif",
+      fontFamily: '"Times New Roman", Times, serif',
       zIndex: selectedField === key ? 30 : 20,
       userSelect: calibrationMode ? "none" : "auto",
       cursor: calibrationMode ? "move" : "default",
@@ -531,7 +531,7 @@ export const KayakCheckVoucherLayout: React.FC<Props> = ({
               position: "relative",
               overflow: "hidden",
               backgroundColor: "#ffffff",
-              fontFamily: "Arial, Helvetica, sans-serif",
+              fontFamily: '"Times New Roman", Times, serif',
             }}
             onMouseMove={handleMouseMovePage}
             onMouseUp={handleMouseUpPage}
@@ -569,7 +569,7 @@ export const KayakCheckVoucherLayout: React.FC<Props> = ({
                   width: "8.5in",
                   height: "11in",
                   zIndex: 1,
-                  fontFamily: "Arial, Helvetica, sans-serif",
+                  fontFamily: '"Times New Roman", Times, serif',
                   color: "#000000",
                 }}
               >
